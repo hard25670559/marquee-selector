@@ -34,25 +34,25 @@ yarn add @hardanonymous/marquee-selector
 ## 🚀 快速開始
 
 ```typescript
-import { MarqueeSelector } from '@hardanonymous/marquee-selector';
-import '@hardanonymous/marquee-selector/style.css';
+import { MarqueeSelector } from "@hardanonymous/marquee-selector";
+import "@hardanonymous/marquee-selector/style.css";
 
 // 1. 初始化
 const marquee = new MarqueeSelector({
-  container: document.body
+  container: document.body,
 });
 
 // 2. 添加目標配置
 marquee.addTarget({
-  selector: '.item',
+  selector: ".item",
   onSelectionChange: (elements) => {
-    console.log('選取變化:', elements);
-    elements.forEach(el => el.classList.add('selected'));
+    console.log("選取變化:", elements);
+    elements.forEach((el) => el.classList.add("selected"));
   },
   onClearClick: (elements) => {
-    console.log('清除選取');
-    elements.forEach(el => el.classList.remove('selected'));
-  }
+    console.log("清除選取");
+    elements.forEach((el) => el.classList.remove("selected"));
+  },
 });
 
 // 3. 啟用框選
@@ -65,9 +65,9 @@ marquee.enable();
 
 ```vue
 <script setup lang="ts">
-import { ref, onMounted, onUnmounted } from 'vue';
-import { MarqueeSelector } from '@hardanonymous/marquee-selector';
-import '@hardanonymous/marquee-selector/style.css';
+import { ref, onMounted, onUnmounted } from "vue";
+import { MarqueeSelector } from "@hardanonymous/marquee-selector";
+import "@hardanonymous/marquee-selector/style.css";
 
 const containerRef = ref<HTMLElement>();
 const selectedIds = ref<number[]>([]);
@@ -76,16 +76,16 @@ let marquee: MarqueeSelector | null = null;
 onMounted(() => {
   if (containerRef.value) {
     marquee = new MarqueeSelector({
-      container: containerRef.value
+      container: containerRef.value,
     });
 
     marquee.addTarget({
-      selector: '.item',
+      selector: ".item",
       onSelectionChange: (elements) => {
-        selectedIds.value = elements.map(el => 
-          Number(el.getAttribute('data-id'))
+        selectedIds.value = elements.map((el) =>
+          Number(el.getAttribute("data-id"))
         );
-      }
+      },
     });
 
     marquee.enable();
@@ -99,8 +99,8 @@ onUnmounted(() => {
 
 <template>
   <div ref="containerRef">
-    <div 
-      v-for="item in items" 
+    <div
+      v-for="item in items"
       :key="item.id"
       :data-id="item.id"
       class="item"
@@ -115,9 +115,9 @@ onUnmounted(() => {
 ### React
 
 ```tsx
-import { useEffect, useRef, useState } from 'react';
-import { MarqueeSelector } from '@hardanonymous/marquee-selector';
-import '@hardanonymous/marquee-selector/style.css';
+import { useEffect, useRef, useState } from "react";
+import { MarqueeSelector } from "@hardanonymous/marquee-selector";
+import "@hardanonymous/marquee-selector/style.css";
 
 function App() {
   const containerRef = useRef<HTMLDivElement>(null);
@@ -127,17 +127,15 @@ function App() {
     if (!containerRef.current) return;
 
     const marquee = new MarqueeSelector({
-      container: containerRef.current
+      container: containerRef.current,
     });
 
     marquee.addTarget({
-      selector: '.item',
+      selector: ".item",
       onSelectionChange: (elements) => {
-        const ids = elements.map(el => 
-          Number(el.getAttribute('data-id'))
-        );
+        const ids = elements.map((el) => Number(el.getAttribute("data-id")));
         setSelectedIds(ids);
-      }
+      },
     });
 
     marquee.enable();
@@ -147,11 +145,11 @@ function App() {
 
   return (
     <div ref={containerRef}>
-      {items.map(item => (
+      {items.map((item) => (
         <div
           key={item.id}
           data-id={item.id}
-          className={`item ${selectedIds.includes(item.id) ? 'selected' : ''}`}
+          className={`item ${selectedIds.includes(item.id) ? "selected" : ""}`}
         >
           {item.name}
         </div>
@@ -164,6 +162,7 @@ function App() {
 ## 📖 完整文檔
 
 查看 [完整文檔](./docs/README.md) 了解：
+
 - 詳細的 API 參考
 - 進階使用方式
 - 與拖拽功能整合
@@ -195,6 +194,6 @@ MIT License - 詳見 [LICENSE](./LICENSE) 文件
 
 ## 🔗 相關連結
 
-- [GitHub Repository](https://github.com/hardanonymous/marquee-selector)
+- [GitHub Repository](https://github.com/hard25670559/marquee-selection)
 - [npm Package](https://www.npmjs.com/package/@hardanonymous/marquee-selector)
-- [問題回報](https://github.com/hardanonymous/marquee-selector/issues)
+- [問題回報](https://github.com/hard25670559/marquee-selection/issues)

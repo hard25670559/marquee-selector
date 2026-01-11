@@ -1,6 +1,6 @@
 {
   "name": "@hardanonymous/marquee-selector",
-  "version": "0.0.4",
+  "version": "0.0.5",
   "description": "A framework-agnostic marquee selection library with drag & text selection protection",
   "author": "hardanonymous <hard25670559@gmail.com>",
   "publishConfig": {
