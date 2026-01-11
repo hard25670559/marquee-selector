@@ -1,0 +1,60 @@
+{
+  "name": "@hardanonymous/marquee-selector",
+  "version": "0.0.1",
+  "description": "A framework-agnostic marquee selection library with drag & text selection protection",
+  "author": "hardanonymous <hard25670559@gmail.com>",
+  "type": "module",
+  "main": "./dist/index.cjs",
+  "module": "./dist/index.mjs",
+  "types": "./dist/index.d.ts",
+  "exports": {
+    ".": {
+      "import": "./dist/index.mjs",
+      "require": "./dist/index.cjs",
+      "types": "./dist/index.d.ts"
+    },
+    "./style.css": "./dist/marquee-selector.css"
+  },
+  "files": [
+    "dist",
+    "docs",
+    "README.md",
+    "LICENSE"
+  ],
+  "scripts": {
+    "build": "rollup -c",
+    "dev": "rollup -c -w",
+    "prepublishOnly": "npm run build"
+  },
+  "keywords": [
+    "marquee",
+    "selection",
+    "drag-selection",
+    "box-selection",
+    "marquee-selection",
+    "typescript",
+    "framework-agnostic",
+    "vue",
+    "react",
+    "vanilla-js"
+  ],
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/hardanonymous/marquee-selector.git"
+  },
+  "bugs": {
+    "url": "https://github.com/hardanonymous/marquee-selector/issues"
+  },
+  "homepage": "https://github.com/hardanonymous/marquee-selector#readme",
+  "devDependencies": {
+    "@rollup/plugin-terser": "^0.4.4",
+    "@rollup/plugin-typescript": "^11.1.5",
+    "cssnano": "^7.1.2",
+    "cssnano-preset-default": "^7.0.10",
+    "rollup": "^4.9.0",
+    "rollup-plugin-postcss": "^4.0.2",
+    "tslib": "^2.6.2",
+    "typescript": "^5.3.3"
+  }
+}

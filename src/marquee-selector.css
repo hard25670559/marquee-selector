@@ -1,0 +1,47 @@
+/**
+ * MarqueeSelector 框選元件樣式
+ *
+ * 使用方式：
+ * 1. 引入此 CSS 檔案：import '@/styles/marquee-selector.css'
+ * 2. 透過 CSS 變數自定義樣式（在你的全域 CSS 中覆寫）：
+ *    :root {
+ *      --marquee-border-color: #ff0000;
+ *      --marquee-bg-color: rgba(255, 0, 0, 0.1);
+ *      --marquee-z-index: 10000;
+ *    }
+ * 3. 或透過 boxStyle 選項直接覆寫：
+ *    new MarqueeSelector({
+ *      container: '#app',
+ *      boxStyle: { border: '2px dashed red' }
+ *    })
+ */
+
+/* CSS 變數定義（可被覆寫） */
+:root {
+  --marquee-border-width: 1px;
+  --marquee-border-style: solid;
+  --marquee-border-color: #409eff;
+  --marquee-bg-color: rgba(64, 158, 255, 0.2);
+  --marquee-z-index: 9999;
+}
+
+/* 選取框預設樣式 */
+.marquee-selection-box {
+  position: absolute;
+  border: var(--marquee-border-width) var(--marquee-border-style) var(--marquee-border-color);
+  background-color: var(--marquee-bg-color);
+  pointer-events: none; /* 讓點擊穿透 */
+  z-index: var(--marquee-z-index);
+  display: none; /* 初始隱藏 */
+}
+
+/* 選取框顯示狀態 */
+.marquee-selection-box.active {
+  display: block;
+}
+
+/* 用於臨時關閉整頁用戶反白（框選進行中時） */
+/* 注意：允許文字選取的元素會在框選啟動前被攔截，不受此影響 */
+.disable-user-select {
+  user-select: none !important;
+}

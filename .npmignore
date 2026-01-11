@@ -1,0 +1,13 @@
+src/
+examples/
+.git/
+.gitignore
+.github/
+tsconfig.json
+rollup.config.js
+*.log
+*.md
+!README.md
+!docs/**/*.md
+.vscode/
+.idea/
