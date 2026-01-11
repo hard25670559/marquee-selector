@@ -194,6 +194,6 @@ MIT License - 詳見 [LICENSE](./LICENSE) 文件
 
 ## 🔗 相關連結
 
-- [GitHub Repository](https://github.com/hard25670559/marquee-selection)
+- [GitHub Repository](https://github.com/hard25670559/marquee-selector)
 - [npm Package](https://www.npmjs.com/package/@hardanonymous/marquee-selector)
-- [問題回報](https://github.com/hard25670559/marquee-selection/issues)
+- [問題回報](https://github.com/hard25670559/marquee-selector/issues)
