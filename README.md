@@ -3,7 +3,9 @@
 [![npm version](https://img.shields.io/npm/v/@hardanonymous/marquee-selector.svg)](https://www.npmjs.com/package/@hardanonymous/marquee-selector)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
 
-一個框架無關的 JavaScript/TypeScript 框選工具，允許使用者通過滑鼠拖曳選取頁面上的元素。
+## 🎮 Demo
+
+體驗線上 Demo：[Marquee Selector Demo](https://hard25670559.github.io/MarqueeSelectorVanillaJSExample/)
 
 ## ✨ 特性
 
