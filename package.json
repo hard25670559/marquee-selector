@@ -1,8 +1,11 @@
 {
   "name": "@hardanonymous/marquee-selector",
-  "version": "0.0.1",
+  "version": "0.0.2",
   "description": "A framework-agnostic marquee selection library with drag & text selection protection",
   "author": "hardanonymous <hard25670559@gmail.com>",
+  "publishConfig": {
+    "access": "public"
+  },
   "type": "module",
   "main": "./dist/index.cjs",
   "module": "./dist/index.mjs",
@@ -18,13 +21,14 @@
   "files": [
     "dist",
     "docs",
+    "examples",
     "README.md",
     "LICENSE"
   ],
   "scripts": {
     "build": "rollup -c",
     "dev": "rollup -c -w",
-    "prepublishOnly": "npm run build"
+    "prepublishOnly": "rm -rf examples/node_modules && npm run build"
   },
   "keywords": [
     "marquee",
