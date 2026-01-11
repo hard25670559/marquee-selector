@@ -1,6 +1,6 @@
 {
   "name": "@hardanonymous/marquee-selector",
-  "version": "0.0.3",
+  "version": "0.0.4",
   "description": "A framework-agnostic marquee selection library with drag & text selection protection",
   "author": "hardanonymous <hard25670559@gmail.com>",
   "publishConfig": {
@@ -45,7 +45,7 @@
   "license": "MIT",
   "repository": {
     "type": "git",
-    "url": "https://github.com/hard25670559/marquee-selector.git"
+    "url": "https://github.com/hard25670559/marquee-selection.git"
   },
   "bugs": {
     "url": "https://github.com/hard25670559/marquee-selection/issues"
